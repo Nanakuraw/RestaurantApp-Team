@@ -22,7 +22,7 @@ namespace RestaurantApp
             Console.WriteLine("เพิ่มชื่อร้าน : ");
             string name = Console.ReadLine();
 
-            Console.WriteLine("ระบุประเภทร้าน : ");
+            Console.WriteLine("ระบุประเภทร้านอิอิ : ");
             string type = Console.ReadLine();
 
             Console.WriteLine("เพิ่มคะแนนของร้าน : ");
