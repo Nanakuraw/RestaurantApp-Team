@@ -24,7 +24,7 @@ namespace RestaurantApp
                Console.WriteLine($"{item.Name} Type:{item.Type} -- {item.Rate}");
               
            }
-            Console.WriteLine($"จำนวนร้านทั้งหมด:{restaurants.Count}");
+            Console.WriteLine($"จำนวนร้านทั้งหมดอิอิ:{restaurants.Count}");
 
             double average = restaurants.Average(item => item.Rate);
 
